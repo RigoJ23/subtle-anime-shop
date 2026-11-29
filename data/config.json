@@ -1,0 +1,60 @@
+{
+  "shop_name": "SubtleAnimeArt",
+  "printify": {
+    "shop_id": 29952720,
+    "shop_title": "My Etsy Store",
+    "blueprint_id": 282,
+    "blueprint_title": "Matte Vertical Posters",
+    "print_provider_id": 234,
+    "print_provider_name": "Today's Graphics",
+    "variants": {
+      "11x14": 43135,
+      "16x20": 43141
+    },
+    "provider_choice_note": "Picked 2026-11-29 from live API: lowest total US cost (product + shipping) for both sizes, 2-5 day handling. Ratings are not exposed by the Printify API; check them in the Printify catalog."
+  },
+  "prices": {
+    "11x14": 29.0,
+    "16x20": 36.0,
+    "digital": 6.0
+  },
+  "fees": {
+    "listing": 0.2,
+    "transaction_pct": 0.065,
+    "processing_pct": 0.03,
+    "processing_fixed": 0.25,
+    "offsite_ads_pct": 0.15,
+    "margin_floor_pct": 0.2,
+    "max_price_change_pct": 0.2
+  },
+  "etsy": {
+    "shop_id": null,
+    "user_id": null,
+    "digital_taxonomy_name": "Digital Prints",
+    "digital_taxonomy_id": null,
+    "shop_section_title": "Collection 01",
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "scopes": "listings_r listings_w listings_d shops_r shops_w transactions_r profile_r",
+    "redirect_uri": "https://localhost:3003/oauth/redirect"
+  },
+  "google": {
+    "tracker_sheet_title": "SubtleAnimeArt – Shop Tracker",
+    "tracker_sheet_id": "1hzWJ6dtRVOqT-7Suvn_BQ28JFe2ow8_huv-3gJRoOyw",
+    "token_sheet_title": "SubtleAnimeArt – Token Store",
+    "token_sheet_id": "1emw3VYPwhhUVchR_FuNJbPOQt313ypz-wrJLfp2TJWg",
+    "token_cell": "token!A2",
+    "tracker_sheet_url": "https://docs.google.com/spreadsheets/d/1hzWJ6dtRVOqT-7Suvn_BQ28JFe2ow8_huv-3gJRoOyw/edit",
+    "tabs": {
+      "pending": "Pending Approval!A:P (Status = column O)",
+      "catalog": "Catalog!A:J",
+      "sales": "Sales!A:J (column I Profit is a formula: leave it blank when appending)",
+      "weekly": "Weekly Summary!A:I (column E Margin % is a formula: leave blank)"
+    }
+  },
+  "artist": {
+    "designs_per_week": 2,
+    "start_after": "2026-11-29"
+  }
+}

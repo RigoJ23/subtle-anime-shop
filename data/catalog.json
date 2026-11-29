@@ -7,7 +7,7 @@
       "collection": "Collection 01",
       "anime_internal": "One Piece",
       "concept_internal": "Straw Hat Adrift (One Piece)",
-      "status": "launch-pending",
+      "status": "launch-drafts",
       "files": {
         "originals": {
           "11x14": "art/originals/1_OnePiece_Adrift_11x14.png",
@@ -59,9 +59,13 @@
           "description": "A lone straw hat drifting on still water, the kind of quiet moment that comes right after a long adventure.\n\nThis piece keeps things simple: soft dusk tones, clean linework and a lot of open space so the hat does all the talking. Fans will catch the reference right away. Everyone else just sees a calm, good-looking ocean print.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
         }
       },
-      "printify_product_id": null,
+      "printify_product_id": "6b0cad5b66c9fb54120239fc",
       "etsy_physical_listing_id": null,
-      "etsy_digital_listing_id": null
+      "etsy_digital_listing_id": null,
+      "costs": {
+        "11x14": 13.03,
+        "16x20": 14.64
+      }
     },
     {
       "slug": "village-ramen-stand",
@@ -70,7 +74,7 @@
       "collection": "Collection 01",
       "anime_internal": "Naruto",
       "concept_internal": "Village Ramen Stand (Naruto)",
-      "status": "launch-pending",
+      "status": "launch-drafts",
       "files": {
         "originals": {
           "11x14": "art/originals/2_Naruto_VillageRamen_11x14.png",
@@ -122,9 +126,13 @@
           "description": "A small ramen stand glowing at the edge of a quiet village, the warm spot everyone ends up at after a long day.\n\nWarm lantern light against a muted night palette gives this one a cozy, lived-in feel. It's minimal enough for a kitchen, office or living room, but anyone who grew up on the series will know exactly which stand this is.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
         }
       },
-      "printify_product_id": null,
+      "printify_product_id": "6b0cad60ef831803ba055a2f",
       "etsy_physical_listing_id": null,
-      "etsy_digital_listing_id": null
+      "etsy_digital_listing_id": null,
+      "costs": {
+        "11x14": 13.03,
+        "16x20": 14.64
+      }
     },
     {
       "slug": "world-tree",
@@ -133,7 +141,7 @@
       "collection": "Collection 01",
       "anime_internal": "Hunter x Hunter",
       "concept_internal": "World Tree (Hunter x Hunter)",
-      "status": "launch-pending",
+      "status": "launch-drafts",
       "files": {
         "originals": {
           "11x14": "art/originals/3_HxH_WorldTree_11x14.png",
@@ -185,9 +193,13 @@
           "description": "One impossibly tall tree rising above the clouds, for anyone who's ever wanted to climb to the top just to see what's up there.\n\nThe layered sage greens, soft cream sky and strong vertical composition make this a calm statement piece. It reads as a dreamy landscape at first glance, with a quiet nod for the fans.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
         }
       },
-      "printify_product_id": null,
+      "printify_product_id": "6b0cad66d27742f2290114fc",
       "etsy_physical_listing_id": null,
-      "etsy_digital_listing_id": null
+      "etsy_digital_listing_id": null,
+      "costs": {
+        "11x14": 13.03,
+        "16x20": 14.64
+      }
     }
   ]
 }

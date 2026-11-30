@@ -28,6 +28,7 @@ The two scheduled cloud runs follow `pipelines/weekly.md` and `pipelines/daily.m
 9. **Get real costs from the Printify API.** Never guess costs, variant IDs or provider IDs.
 
 ## DRY_RUN
+- **Claude sessions always run scripts with `DRY_RUN=true`.** Every write to Etsy or Printify, and every Pending Approval / Catalog row, is done by the GitHub Actions workflow `.github/workflows/live.yml` (`scripts/live.py`), daily at 10am Pacific. Never run `DRY_RUN=false` or `scripts/live.py` in a Claude session.
 - `DRY_RUN=true` (default) means do everything except publish, post or email. Every script that writes to Etsy or Printify, or that would make something visible, checks `scripts/common.py:dry_run()` and logs what it *would* do to `data/logs/YYYY-MM-DD.jsonl`.
 - Agents using connectors (Gmail, Sheets) follow the same rule. In dry-run they write to the log, not the sheet. They may create Gmail **drafts** (drafts are never visible to buyers), but they never call `send_message`.
 - Read-only calls (GET requests, Printify cost lookups) are allowed in dry-run.

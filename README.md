@@ -16,6 +16,21 @@ A team of Claude Code subagents that runs the SubtleAnimeArt Etsy shop from Clau
 
 Nothing else ever goes live by itself. Tag and description tweaks on live listings are allowed; title, photo and price changes come to you as Pending Approval rows.
 
+## Live steps (GitHub Actions)
+Claude's cloud runs only prepare things. Everything that writes to Etsy or Printify runs in GitHub Actions:
+[`.github/workflows/live.yml`](.github/workflows/live.yml) → `scripts/live.py`, daily at 10am Pacific, or on demand (Actions tab → **Live shop steps** → Run workflow).
+1. Renews the Etsy login and saves the new token to the Token Store sheet.
+2. New designs: Printify product (saved), margin check with real costs, Etsy digital **draft**, Pending Approval row `Waiting`.
+3. Rows you marked `Approved`: published, cross-linked, row set to `Published`. Nothing else goes live.
+
+If a step fails, GitHub emails you, and the run page shows a short summary.
+
+**One-time setup** (repo → Settings → Secrets and variables → Actions → New repository secret):
+- `ETSY_API_KEY`: `keystring:shared_secret` (same value as the cloud environment)
+- `ETSY_KEYSTRING`: your keystring
+- `PRINTIFY_TOKEN`: your Printify API token
+- `GOOGLE_SERVICE_ACCOUNT_JSON`: the full JSON key of a Google service account. Make one in Google Cloud Console (new project → enable **Google Sheets API** → IAM → Service accounts → Create → Keys → Add key → JSON), then share **both** sheets (Shop Tracker and Token Store) with the service account's email as **Editor**.
+
 ## DRY_RUN
 `DRY_RUN=true` (the default if it's not set) does everything except publish, post or email. It logs each skipped action to `data/logs/YYYY-MM-DD.jsonl`. Emails become Gmail drafts. The scheduled tasks say `DRY_RUN=false` in their prompt once you're ready.
 

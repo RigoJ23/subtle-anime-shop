@@ -16,6 +16,10 @@ Lasting changes go into the agent's own playbook section in `data/playbooks/<age
 ---
 
 ## 2026-11-30 · artist
+- Learned: `python scripts/images.py render` failed with "cannot import name '_imaging' from 'PIL'" (default `python` is 3.11 but the installed Pillow is built for 3.13); `/usr/bin/python3` (3.13) rendered both designs fine.
+- Changed: render with `/usr/bin/python3 scripts/images.py render ...` if plain `python` hits the PIL import error (data/playbooks/artist.md).
+
+## 2026-11-30 · artist
 - Learned: owner feedback on the first test-run pieces (Desert Glow, Three Posts): too bare to tell which anime they're from, and every piece so far uses the same navy/sage colors.
 - Changed: style-guide.md now has a palette library with a rotate rule and a "subtle but recognizable" rule (hero subject + 2–3 fan clues); artist.md and store-manager.md check both (concept.md gains palette_family and fan_clues).
 

@@ -375,6 +375,170 @@
           "description": "Three plain wooden posts standing in an empty meadow, with a single red leaf drifting past.\n\nSoft sage and forest greens, clean lines and lots of open sky make this a restful landscape. It works as a quiet nature print for any room, and fans of the series will recognise the spot right away.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
         }
       }
+    },
+    {
+      "slug": "tangerine-hill",
+      "number": 6,
+      "name": "Tangerine Hill",
+      "collection": "Collection 01",
+      "anime_internal": "One Piece",
+      "concept_internal": "Tangerine Hill (One Piece)",
+      "status": "pending-approval",
+      "palette_family": "Sunrise",
+      "concept": "A seaside tangerine orchard at sunrise, the navigator's home-village orchard, with a straw hat with a red band left on the fence, a red pinwheel in the grass and a small caravel with a curled ram-horn prow on the horizon.",
+      "files": {
+        "pending": {
+          "11x14": "art/pending/tangerine-hill/TangerineHill_11x14.png",
+          "16x20": "art/pending/tangerine-hill/TangerineHill_16x20.png"
+        },
+        "web": "art/web/TangerineHill_web.jpg",
+        "buyer": {
+          "11x14": "art/buyer/TangerineHill_11x14.png",
+          "16x20": "art/buyer/TangerineHill_16x20.png"
+        }
+      },
+      "prices": {
+        "11x14": 29.0,
+        "16x20": 36.0,
+        "digital": 6.0
+      },
+      "costs": {
+        "11x14": 13.03,
+        "16x20": 14.64
+      },
+      "costs_note": "Live Printify API read 2026-11-30 from product 6b0cad5b66c9fb54120239fc (blueprint 282, provider 234); re-check after listing-creator saves the new product.",
+      "margin_check": {
+        "11x14": {
+          "passes_floor": true,
+          "worst_case_pct": 29.0
+        },
+        "16x20": {
+          "passes_floor": true,
+          "worst_case_pct": 33.6
+        }
+      },
+      "listing": {
+        "physical": {
+          "title": "Tangerine Hill Print, Minimalist Orchard Wall Art, Subtle Anime Inspired Poster, Sunrise Seaside Art, Cozy Kitchen Decor",
+          "tags": [
+            "subtle anime art",
+            "minimalist anime",
+            "tangerine tree art",
+            "sunrise wall art",
+            "anime room decor",
+            "japanese wall art",
+            "minimalist poster",
+            "seaside print",
+            "anime gift for him",
+            "orange tree art",
+            "kitchen wall art",
+            "matte art print",
+            "gamer room decor"
+          ],
+          "description": "A tangerine orchard on a hill by the sea at sunrise, with a straw hat left on the fence and a small ship out on the horizon.\n\nWarm peach and soft orange tones, clean linework and plenty of open sky keep this one calm and bright. Fans will spot the small details in the grass and on the water. Everyone else just sees a gentle sunrise landscape.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nDetails\n• Printed on premium matte paper, so there's no glare behind frame glass\n• Sizes: 11x14 or 16x20 (choose above)\n• Frame not included\n• Printed to order and shipped in protective packaging\n\nWant to print it yourself? This design is also available as a digital download in my shop. [link to the digital listing]\n\nDesigned by me using AI tools as part of my process."
+        },
+        "digital": {
+          "title": "Tangerine Hill Printable, Minimalist Orchard Wall Art, Subtle Anime Inspired Poster, Sunrise Seaside Art, Digital Download",
+          "tags": [
+            "subtle anime art",
+            "minimalist anime",
+            "tangerine tree art",
+            "sunrise wall art",
+            "anime room decor",
+            "japanese wall art",
+            "minimalist poster",
+            "seaside print",
+            "anime gift for him",
+            "orange tree art",
+            "kitchen wall art",
+            "printable wall art",
+            "gamer room decor"
+          ],
+          "description": "A tangerine orchard on a hill by the sea at sunrise, with a straw hat left on the fence and a small ship out on the horizon.\n\nWarm peach and soft orange tones, clean linework and plenty of open sky keep this one calm and bright. Fans will spot the small details in the grass and on the water. Everyone else just sees a gentle sunrise landscape.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
+        }
+      }
+    },
+    {
+      "slug": "twilight-pier",
+      "number": 7,
+      "name": "Twilight Pier",
+      "collection": "Collection 01",
+      "anime_internal": "Hunter x Hunter",
+      "concept_internal": "Twilight Pier (Hunter x Hunter)",
+      "status": "pending-approval",
+      "palette_family": "Dusk",
+      "concept": "A fishing rod resting on a quiet island pier at dusk, with a whale-shaped island on the horizon, an exam-style airship drifting overhead and a green rowboat numbered 405 moored below.",
+      "files": {
+        "pending": {
+          "11x14": "art/pending/twilight-pier/TwilightPier_11x14.png",
+          "16x20": "art/pending/twilight-pier/TwilightPier_16x20.png"
+        },
+        "web": "art/web/TwilightPier_web.jpg",
+        "buyer": {
+          "11x14": "art/buyer/TwilightPier_11x14.png",
+          "16x20": "art/buyer/TwilightPier_16x20.png"
+        }
+      },
+      "prices": {
+        "11x14": 29.0,
+        "16x20": 36.0,
+        "digital": 6.0
+      },
+      "costs": {
+        "11x14": 13.03,
+        "16x20": 14.64
+      },
+      "costs_note": "Live Printify API read 2026-11-30 from product 6b0cad5b66c9fb54120239fc (blueprint 282, provider 234); re-check after listing-creator saves the new product.",
+      "margin_check": {
+        "11x14": {
+          "passes_floor": true,
+          "worst_case_pct": 29.0
+        },
+        "16x20": {
+          "passes_floor": true,
+          "worst_case_pct": 33.6
+        }
+      },
+      "listing": {
+        "physical": {
+          "title": "Twilight Pier Print, Minimalist Fishing Pier Wall Art, Subtle Anime Inspired Poster, Dusk Island Art, Calm Evening Decor",
+          "tags": [
+            "subtle anime art",
+            "minimalist anime",
+            "fishing pier art",
+            "dusk wall art",
+            "anime room decor",
+            "japanese wall art",
+            "minimalist poster",
+            "island sunset print",
+            "anime gift for him",
+            "fishing rod art",
+            "coastal wall art",
+            "matte art print",
+            "gamer room decor"
+          ],
+          "description": "A fishing rod resting on a quiet pier at dusk, with a whale-shaped island on the horizon and a small green rowboat tied up below.\n\nDeep blues and soft violet light, clean lines and a lot of open space make this a still, easy-to-live-with print. Fans will notice the airship drifting overhead and the number on the boat. Everyone else just sees a peaceful evening by the water.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nDetails\n• Printed on premium matte paper, so there's no glare behind frame glass\n• Sizes: 11x14 or 16x20 (choose above)\n• Frame not included\n• Printed to order and shipped in protective packaging\n\nWant to print it yourself? This design is also available as a digital download in my shop. [link to the digital listing]\n\nDesigned by me using AI tools as part of my process."
+        },
+        "digital": {
+          "title": "Twilight Pier Printable, Minimalist Fishing Pier Wall Art, Subtle Anime Inspired Poster, Dusk Island Art, Digital Download",
+          "tags": [
+            "subtle anime art",
+            "minimalist anime",
+            "fishing pier art",
+            "dusk wall art",
+            "anime room decor",
+            "japanese wall art",
+            "minimalist poster",
+            "island sunset print",
+            "anime gift for him",
+            "fishing rod art",
+            "coastal wall art",
+            "printable wall art",
+            "gamer room decor"
+          ],
+          "description": "A fishing rod resting on a quiet pier at dusk, with a whale-shaped island on the horizon and a small green rowboat tied up below.\n\nDeep blues and soft violet light, clean lines and a lot of open space make this a still, easy-to-live-with print. Fans will notice the airship drifting overhead and the number on the boat. Everyone else just sees a peaceful evening by the water.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
+        }
+      }
     }
   ]
 }

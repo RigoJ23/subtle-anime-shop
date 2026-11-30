@@ -26,6 +26,7 @@ A price change must pass `pricing.py check-change` and `pricing.py margin`. Then
 ## 4. Email the owner only if something needs them
 Send one short email to `REPORT_EMAIL` **only if** there's at least one of: an urgent customer draft, an order flag,
 a blocked publish, a failed step, or an Etsy login problem. Subject `SubtleAnimeArt: <n> thing(s) need you`, and one bullet each with a link.
+If an agent changed its process today (new `data/learnings.md` entry), add one line per change, but only when the email is going out anyway. Learnings alone never trigger an email; they roll up into the weekly email.
 Also list what was published today (with live links), if anything. No email on a quiet day. In DRY_RUN, create a draft instead of sending.
 
 Finish with `pipelines/_setup.md` → Finish.

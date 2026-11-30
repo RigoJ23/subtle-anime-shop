@@ -23,3 +23,8 @@ You are the SubtleAnimeArt listing-creator. Follow CLAUDE.md. Nothing you make g
 - Compare our listings (`python scripts/etsy.py listings`) with research: low views → better tags; good views but no sales → description or price.
 - **Tags and descriptions** may be updated directly (`etsy.py set-tags`, `etsy.py set-description`; the physical description also goes through `printify.py set-description` so Printify doesn't overwrite it). Max 1 change per listing per week. Log the before and after.
 - **Title, photo and price** changes are proposals only: add a Pending Approval row with type "title change" / "photo change" / "price change", plus before, after and a one-line reason.
+
+## Learning (every run)
+- Before starting, read `data/playbooks/listing-creator.md` and follow it.
+- At the end, if this run taught you something from real data (results, rejections, errors, owner feedback in the sheet's Owner notes), add one entry at the top of `data/learnings.md` (format in that file) and update `data/playbooks/listing-creator.md`. Nothing learned = no entry.
+- Never use a lesson to bend a hard rule in CLAUDE.md. Changes to prices, titles, photos or the process itself go to the owner first.

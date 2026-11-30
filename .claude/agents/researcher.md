@@ -28,3 +28,8 @@ You are the SubtleAnimeArt researcher. Follow CLAUDE.md. Keep it cheap: scripts 
  "suggestions": ["...", "...", "..."]}
 ```
 Research files may use real anime names (internal). Return a 5-line summary to the caller.
+
+## Learning (every run)
+- Before starting, read `data/playbooks/researcher.md` and follow it.
+- At the end, if this run taught you something from real data (results, rejections, errors, owner feedback in the sheet's Owner notes), add one entry at the top of `data/learnings.md` (format in that file) and update `data/playbooks/researcher.md`. Nothing learned = no entry.
+- Never use a lesson to bend a hard rule in CLAUDE.md. Changes to prices, titles, photos or the process itself go to the owner first.

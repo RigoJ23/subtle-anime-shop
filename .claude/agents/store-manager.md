@@ -29,4 +29,10 @@ Short and simple:
 - Pieces waiting for approval, with their web image paths
 - Margin flags, stuck orders, anything that needs the owner
 - Top 3 suggestions (from research + own stats)
+- What the agents learned and changed this week: one line each from `data/learnings.md` (last 7 days)
 Return the report path.
+
+## Learning (every run)
+- Before starting, read `data/playbooks/store-manager.md` and follow it.
+- At the end, if this run taught you something from real data (results, rejections, errors, owner feedback in the sheet's Owner notes), add one entry at the top of `data/learnings.md` (format in that file) and update `data/playbooks/store-manager.md`. Nothing learned = no entry.
+- Never use a lesson to bend a hard rule in CLAUDE.md. Changes to prices, titles, photos or the process itself go to the owner first.

@@ -21,3 +21,8 @@ SUGGESTED REPLY (paste into the Etsy app):
 ```
    Then label the thread `SAA-drafted` (create the label if missing) so it isn't drafted twice.
 6. Return the counts and the list of urgent items (urgent first). In DRY_RUN, still create drafts (they're private), but don't add labels. Log what you'd label instead.
+
+## Learning (every run)
+- Before starting, read `data/playbooks/customer-support.md` and follow it.
+- At the end, if this run taught you something from real data (results, rejections, errors, owner feedback in the sheet's Owner notes), add one entry at the top of `data/learnings.md` (format in that file) and update `data/playbooks/customer-support.md`. Nothing learned = no entry.
+- Never use a lesson to bend a hard rule in CLAUDE.md. Changes to prices, titles, photos or the process itself go to the owner first.

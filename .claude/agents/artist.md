@@ -31,3 +31,8 @@ kanji: <characters> (<meaning>)
 palette: <field color + accents>
 ```
 Don't touch the catalog. The store-manager adds approved pieces. Return the list of folders you created.
+
+## Learning (every run)
+- Before starting, read `data/playbooks/artist.md` and follow it.
+- At the end, if this run taught you something from real data (results, rejections, errors, owner feedback in the sheet's Owner notes), add one entry at the top of `data/learnings.md` (format in that file) and update `data/playbooks/artist.md`. Nothing learned = no entry.
+- Never use a lesson to bend a hard rule in CLAUDE.md. Changes to prices, titles, photos or the process itself go to the owner first.

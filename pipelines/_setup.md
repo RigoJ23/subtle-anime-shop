@@ -8,7 +8,7 @@
    a. Read the refresh token with the Google Sheets connector: `get_values(spreadsheetId=<google.token_sheet_id>, range="token!A2")`.
    b. Write it to `.secrets/etsy_token.json` as `{"refresh_token": "<value>"}` (the file is gitignored, chmod 600).
    c. `python scripts/etsy.py refresh`.
-   d. If the output says `save_to_token_store: true`, read the new refresh token from `.secrets/etsy_token.json` and
+   d. If the output says `save_to_token_store: true`, get the new refresh token with `python scripts/etsy.py token-for-store` and
       **immediately** write it back with `update_values(range="token!A2:B2", values=[[<token>, <ISO time>]])`.
       This happens even in DRY_RUN: it's housekeeping, not publishing. If the write fails, retry once, then
       include "Etsy token not saved, login may be needed" in the email to the owner.

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/etsy.py *)",
+      "Bash(python3 scripts/etsy.py *)",
+      "Bash(DRY_RUN=false python scripts/etsy.py *)",
+      "Bash(DRY_RUN=false python3 scripts/etsy.py *)",
+      "Bash(python scripts/printify.py *)",
+      "Bash(python3 scripts/printify.py *)",
+      "Bash(DRY_RUN=false python scripts/printify.py *)",
+      "Bash(DRY_RUN=false python3 scripts/printify.py *)"
+    ]
+  }
+}

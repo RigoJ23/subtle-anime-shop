@@ -15,6 +15,6 @@
    e. Never echo, log or commit the token.
 
 ## Finish
-1. `git add data art pipelines -- ':!art/buyer'` then `git commit -m "<weekly|daily> run YYYY-MM-DD"` and push to `main`
+1. `git add data art pipelines` (`art/buyer/` and `.secrets/` stay out because they're gitignored) then `git commit -m "<weekly|daily> run YYYY-MM-DD"` and push to `main`
    (retry with `git pull --rebase` on conflict). Never commit `.secrets/` or `.env`.
 2. Append a 3-line summary to `data/logs/runs.md`.

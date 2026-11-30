@@ -7,7 +7,7 @@
       "collection": "Collection 01",
       "anime_internal": "One Piece",
       "concept_internal": "Straw Hat Adrift (One Piece)",
-      "status": "approved",
+      "status": "live",
       "files": {
         "originals": {
           "11x14": "art/originals/1_OnePiece_Adrift_11x14.png",
@@ -60,11 +60,16 @@
         }
       },
       "printify_product_id": "6b0cad5b66c9fb54120239fc",
-      "etsy_physical_listing_id": null,
+      "etsy_physical_listing_id": 4629272816,
       "etsy_digital_listing_id": 4629258417,
       "costs": {
         "11x14": 13.03,
         "16x20": 14.64
+      },
+      "published_at": "2026-11-30",
+      "links": {
+        "physical": "https://www.etsy.com/listing/4629272816",
+        "digital": "https://www.etsy.com/listing/4629258417"
       }
     },
     {
@@ -74,7 +79,7 @@
       "collection": "Collection 01",
       "anime_internal": "Naruto",
       "concept_internal": "Village Ramen Stand (Naruto)",
-      "status": "approved",
+      "status": "live",
       "files": {
         "originals": {
           "11x14": "art/originals/2_Naruto_VillageRamen_11x14.png",
@@ -127,11 +132,16 @@
         }
       },
       "printify_product_id": "6b0cad60ef831803ba055a2f",
-      "etsy_physical_listing_id": null,
+      "etsy_physical_listing_id": 4629272902,
       "etsy_digital_listing_id": 4629268382,
       "costs": {
         "11x14": 13.03,
         "16x20": 14.64
+      },
+      "published_at": "2026-11-30",
+      "links": {
+        "physical": "https://www.etsy.com/listing/4629272902",
+        "digital": "https://www.etsy.com/listing/4629268382"
       }
     },
     {
@@ -141,7 +151,7 @@
       "collection": "Collection 01",
       "anime_internal": "Hunter x Hunter",
       "concept_internal": "World Tree (Hunter x Hunter)",
-      "status": "approved",
+      "status": "live",
       "files": {
         "originals": {
           "11x14": "art/originals/3_HxH_WorldTree_11x14.png",
@@ -194,11 +204,16 @@
         }
       },
       "printify_product_id": "6b0cad66d27742f2290114fc",
-      "etsy_physical_listing_id": null,
+      "etsy_physical_listing_id": 4629263073,
       "etsy_digital_listing_id": 4629258559,
       "costs": {
         "11x14": 13.03,
         "16x20": 14.64
+      },
+      "published_at": "2026-11-30",
+      "links": {
+        "physical": "https://www.etsy.com/listing/4629263073",
+        "digital": "https://www.etsy.com/listing/4629258559"
       }
     }
   ]

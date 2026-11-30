@@ -13,6 +13,7 @@ Commands:
   auth-url                         print the one-time login URL (PKCE) for the owner
   exchange --code <code>           swap the code from the redirect URL for tokens
   refresh                          refresh the access token; writes the new refresh token to .secrets
+  token-for-store                  print ONLY the current refresh token, for the Token Store save (never log/commit it)
   whoami                           user_id + shop_id (stores them in config.json)
   taxonomy --find "Digital Prints"
   create-digital --design <slug>   draft digital listing + image + 2 files (blocked in DRY_RUN)
@@ -160,6 +161,11 @@ def cmd_exchange(code):
     PKCE_FILE.unlink(missing_ok=True)
     log("etsy.authorized")
     out({"ok": True, "token_file": str(TOKEN_FILE.relative_to(ROOT)), "next": "save refresh_token to Token Store sheet"})
+
+
+def cmd_token_for_store():
+    """Print the refresh token so the pipeline can write it to the Token Store sheet. Nothing else uses this."""
+    print(read_token()["refresh_token"])
 
 
 def cmd_whoami():
@@ -310,7 +316,7 @@ def cmd_search(q, limit):
 def main():
     ap = argparse.ArgumentParser()
     s = ap.add_subparsers(dest="cmd", required=True)
-    for n in ("auth-url", "refresh", "whoami"):
+    for n in ("auth-url", "refresh", "whoami", "token-for-store"):
         s.add_parser(n)
     p = s.add_parser("exchange"); p.add_argument("--code", required=True)
     p = s.add_parser("taxonomy"); p.add_argument("--find", required=True)
@@ -324,7 +330,8 @@ def main():
     p = s.add_parser("receipts"); p.add_argument("--since")
     p = s.add_parser("search"); p.add_argument("--q", required=True); p.add_argument("--limit", type=int, default=50)
     a = ap.parse_args()
-    {"auth-url": cmd_auth_url, "refresh": lambda: cmd_refresh(), "whoami": cmd_whoami}.get(a.cmd, lambda: None)()
+    {"auth-url": cmd_auth_url, "refresh": lambda: cmd_refresh(), "whoami": cmd_whoami,
+     "token-for-store": cmd_token_for_store}.get(a.cmd, lambda: None)()
     if a.cmd == "exchange": cmd_exchange(a.code)
     elif a.cmd == "taxonomy": cmd_taxonomy(a.find)
     elif a.cmd == "create-digital": cmd_create_digital(a.design)

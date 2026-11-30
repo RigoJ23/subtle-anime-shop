@@ -2,7 +2,7 @@
 
 ## Start
 1. `cd` to the repo root. `git pull --ff-only origin main`.
-2. Tools: `pip install -q -r requirements.txt` and, if `fc-list | grep -qi "CJK"` fails, `apt-get install -y -q fonts-noto-cjk` (weekly only, needed by the artist).
+2. Tools: `python -m pip install -q -r requirements.txt` (use `python -m pip`, not bare `pip`, so the packages go to the same Python the scripts run on) and, if `fc-list | grep -qi "CJK"` fails, `apt-get install -y -q fonts-noto-cjk` (weekly only, needed by the artist).
 3. Mode: export `DRY_RUN` exactly as the scheduled-task prompt says (default `true`). Print it in the run log.
 4. Etsy login (skip if `ETSY_KEYSTRING` is not set; then Etsy steps report "Etsy not connected yet"):
    a. Read the refresh token with the Google Sheets connector: `get_values(spreadsheetId=<google.token_sheet_id>, range="token!A2")`.

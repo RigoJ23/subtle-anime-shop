@@ -57,8 +57,12 @@ def cmd_prepare(slug):
     d = next((x for x in cat["designs"] if x["slug"] == slug), None)
     if not d:
         die(f"{slug} not in catalog")
+    # Launch designs keep their source art in files.originals; artist designs in files.pending.
+    srcs = d["files"].get("originals") or d["files"].get("pending")
+    if not srcs:
+        die(f"{slug} has no files.originals or files.pending in the catalog")
     res = {}
-    for size, src in d["files"]["originals"].items():
+    for size, src in srcs.items():
         im = Image.open(ROOT / src)
         if im.size != SIZES[size]:
             die(f"{src} is {im.size}, expected {SIZES[size]}")

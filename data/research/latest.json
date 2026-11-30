@@ -16,61 +16,64 @@
     "n": 0
    },
    "all_sizes": {
-    "p25": 14.0,
-    "median": 23.49,
+    "p25": 14.5,
+    "median": 22.38,
     "p75": 40.0,
-    "n": 212
+    "n": 202
    }
   },
   "digital": {
    "p25": 4.0,
-   "median": 5.99,
-   "p75": 9.16,
-   "n": 154
+   "median": 6.0,
+   "p75": 9.99,
+   "n": 174
   }
  },
  "top_tags": [
   "japanese wall art",
-  "digital download",
-  "anime wall art",
-  "anime poster",
-  "minimalist poster",
-  "anime room decor",
-  "anime",
-  "printable wall art",
-  "minimalist anime",
-  "japanese poster",
   "japandi wall art",
-  "japanese art",
-  "home decor",
-  "gamer room decor",
-  "wall art",
-  "manga wall art",
+  "digital download",
+  "printable wall art",
+  "zen wall art",
+  "minimalist poster",
+  "anime poster",
+  "japanese poster",
+  "anime wall art",
+  "zen wall decor",
+  "anime",
+  "neutral wall art",
+  "minimalist art",
   "japanese decor",
   "minimalist wall art",
-  "anime wall decor",
   "asian wall art",
+  "wabi sabi decor",
+  "japandi decor",
   "instant download",
-  "anime print",
-  "living room art",
-  "anime decor",
+  "minimalist anime",
+  "japanese art",
   "japanese art print",
-  "zen wall art",
-  "japanese anime art",
-  "minimalist",
-  "otaku gift",
-  "gaming room decor"
+  "home decor",
+  "asian wall decor",
+  "wall art",
+  "living room art",
+  "zen home decor",
+  "anime print",
+  "zen decor",
+  "anime room decor"
  ],
  "title_patterns": [
-  "Japanese Wall Art ... (Japandi/Elegant/Stunning) style openers",
-  "<Subject> Poster/Printable, <Style> Wall Art, <Hook> Gift (avg title ~107 chars)",
-  "Digital Download / Printable suffix on download listings"
+  "'Japandi Wall Art' lead (30 of 376 titles start with it)",
+  "'Japanese Wall Art ...' lead",
+  "'Set of 3' bundles",
+  "'<Subject> Poster, <style> Wall Art, Minimalist Anime Print, <fan> Gift' (title length median ~112 chars)"
  ],
  "rising_concepts": [
   "japandi",
   "zen",
+  "wabi sabi",
   "japanese wall art",
-  "minimalist manga"
+  "koi",
+  "set of 3 scenery prints"
  ],
  "own": {
   "listings": [
@@ -119,8 +122,8 @@
   ]
  },
  "suggestions": [
-  "Test physical price at or just above the physical median (about $29 is inside the p25-p75 band of 14-40); keep margin floor check.",
-  "Add japandi / zen / japanese wall art tags, the most common shared tags, to new listings where honest.",
-  "Next designs: calm Japanese-scene concepts (ramen street, torii, koi, mountain) with one small fan detail; download price near $6 matches the median."
+  "Keep physical test price near the all-size median ($22) to $29 (p25-p75 14.5-40); margin floor check applies; sizes are not in API data, so no 11x14/16x20 split.",
+  "Lean on japandi/zen/wabi sabi/japanese wall art tags (top shared tags) where honest; try a 'Set of 3' bundle of calm scenes (strong favorites).",
+  "Digital near $6 median; koi / Japanese-scene concepts with one small fan clue, in rotated palettes."
  ]
 }

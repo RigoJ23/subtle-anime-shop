@@ -215,6 +215,166 @@
         "physical": "https://www.etsy.com/listing/4629263073",
         "digital": "https://www.etsy.com/listing/4629258559"
       }
+    },
+    {
+      "slug": "desert-glow",
+      "number": 4,
+      "name": "Desert Glow",
+      "collection": "Collection 01",
+      "anime_internal": "Dragon Ball Z",
+      "concept_internal": "Desert Glow (Dragon Ball Z)",
+      "status": "pending-approval",
+      "files": {
+        "pending": {
+          "11x14": "art/pending/desert-glow/DesertGlow_11x14.png",
+          "16x20": "art/pending/desert-glow/DesertGlow_16x20.png"
+        },
+        "web": "art/web/DesertGlow_web.jpg",
+        "buyer": {
+          "11x14": "art/buyer/DesertGlow_11x14.png",
+          "16x20": "art/buyer/DesertGlow_16x20.png"
+        }
+      },
+      "prices": {
+        "11x14": 29.0,
+        "16x20": 36.0,
+        "digital": 6.0
+      },
+      "costs": {
+        "11x14": 13.03,
+        "16x20": 14.64
+      },
+      "costs_note": "Reused from most recent catalog costs (provider 234); confirm with printify.py costs after listing-creator saves the product.",
+      "margin_check": {
+        "11x14": {
+          "passes_floor": true,
+          "worst_case_pct": 29.0
+        },
+        "16x20": {
+          "passes_floor": true,
+          "worst_case_pct": 33.6
+        }
+      },
+      "listing": {
+        "physical": {
+          "title": "Desert Glow Print, Minimalist Moonlit Desert Wall Art, Subtle Anime Inspired Poster, Japanese Style Night Art, Zen Decor",
+          "tags": [
+            "subtle anime art",
+            "minimalist anime",
+            "desert night print",
+            "moonlit dune art",
+            "anime room decor",
+            "japanese wall art",
+            "minimalist poster",
+            "golden orbs art",
+            "anime gift for him",
+            "japandi wall art",
+            "zen wall art",
+            "matte art print",
+            "gamer room decor"
+          ],
+          "description": "Seven small golden orbs resting along a dune ridge under a full moon, like a handful of wishes someone left behind.\n\nA deep navy sky, soft plum dunes and warm gold highlights keep this one calm and quiet, with plenty of open space. Most people will see a peaceful desert night. Fans will know exactly what those glowing stones are.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nDetails\n• Printed on premium matte paper, so there's no glare behind frame glass\n• Sizes: 11x14 or 16x20 (choose above)\n• Frame not included\n• Printed to order and shipped in protective packaging\n\nWant to print it yourself? This design is also available as a digital download in my shop. [link to the digital listing]\n\nDesigned by me using AI tools as part of my process."
+        },
+        "digital": {
+          "title": "Desert Glow Printable, Minimalist Moonlit Desert Wall Art, Subtle Anime Inspired Poster, Japanese Style Night Art, Digital Download",
+          "tags": [
+            "subtle anime art",
+            "minimalist anime",
+            "desert night print",
+            "moonlit dune art",
+            "anime room decor",
+            "japanese wall art",
+            "minimalist poster",
+            "golden orbs art",
+            "anime gift for him",
+            "japandi wall art",
+            "zen wall art",
+            "printable wall art",
+            "gamer room decor"
+          ],
+          "description": "Seven small golden orbs resting along a dune ridge under a full moon, like a handful of wishes someone left behind.\n\nA deep navy sky, soft plum dunes and warm gold highlights keep this one calm and quiet, with plenty of open space. Most people will see a peaceful desert night. Fans will know exactly what those glowing stones are.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
+        }
+      }
+    },
+    {
+      "slug": "three-posts",
+      "number": 5,
+      "name": "Three Posts",
+      "collection": "Collection 01",
+      "anime_internal": "Naruto",
+      "concept_internal": "Three Posts (Naruto)",
+      "status": "pending-approval",
+      "files": {
+        "pending": {
+          "11x14": "art/pending/three-posts/ThreePosts_11x14.png",
+          "16x20": "art/pending/three-posts/ThreePosts_16x20.png"
+        },
+        "web": "art/web/ThreePosts_web.jpg",
+        "buyer": {
+          "11x14": "art/buyer/ThreePosts_11x14.png",
+          "16x20": "art/buyer/ThreePosts_16x20.png"
+        }
+      },
+      "prices": {
+        "11x14": 29.0,
+        "16x20": 36.0,
+        "digital": 6.0
+      },
+      "costs": {
+        "11x14": 13.03,
+        "16x20": 14.64
+      },
+      "costs_note": "Reused from most recent catalog costs (provider 234); confirm with printify.py costs after listing-creator saves the product.",
+      "margin_check": {
+        "11x14": {
+          "passes_floor": true,
+          "worst_case_pct": 29.0
+        },
+        "16x20": {
+          "passes_floor": true,
+          "worst_case_pct": 33.6
+        }
+      },
+      "listing": {
+        "physical": {
+          "title": "Three Posts Print, Minimalist Green Meadow Wall Art, Subtle Anime Inspired Poster, Japanese Style Landscape, Zen Decor",
+          "tags": [
+            "subtle anime art",
+            "minimalist anime",
+            "wooden posts print",
+            "green meadow art",
+            "anime room decor",
+            "japanese wall art",
+            "minimalist poster",
+            "falling leaf art",
+            "anime gift for him",
+            "japandi wall art",
+            "zen wall art",
+            "matte art print",
+            "gamer room decor"
+          ],
+          "description": "Three plain wooden posts standing in an empty meadow, with a single red leaf drifting past.\n\nSoft sage and forest greens, clean lines and lots of open sky make this a restful landscape. It works as a quiet nature print for any room, and fans of the series will recognise the spot right away.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nDetails\n• Printed on premium matte paper, so there's no glare behind frame glass\n• Sizes: 11x14 or 16x20 (choose above)\n• Frame not included\n• Printed to order and shipped in protective packaging\n\nWant to print it yourself? This design is also available as a digital download in my shop. [link to the digital listing]\n\nDesigned by me using AI tools as part of my process."
+        },
+        "digital": {
+          "title": "Three Posts Printable, Minimalist Green Meadow Wall Art, Subtle Anime Inspired Poster, Japanese Style Landscape, Digital Download",
+          "tags": [
+            "subtle anime art",
+            "minimalist anime",
+            "wooden posts print",
+            "green meadow art",
+            "anime room decor",
+            "japanese wall art",
+            "minimalist poster",
+            "falling leaf art",
+            "anime gift for him",
+            "japandi wall art",
+            "zen wall art",
+            "printable wall art",
+            "gamer room decor"
+          ],
+          "description": "Three plain wooden posts standing in an empty meadow, with a single red leaf drifting past.\n\nSoft sage and forest greens, clean lines and lots of open sky make this a restful landscape. It works as a quiet nature print for any room, and fans of the series will recognise the spot right away.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
+        }
+      }
     }
   ]
 }

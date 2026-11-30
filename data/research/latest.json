@@ -1,3 +1,126 @@
-{"date": null, "source": "none-yet",
- "note": "No research yet. The first weekly run fills this once Etsy is connected. Until then, prices are the defaults in config.json and no price changes are allowed.",
- "price_bands": {}, "top_tags": [], "title_patterns": [], "rising_concepts": [], "own": {"listings": []}, "suggestions": []}
+{
+ "date": "2026-11-30",
+ "source": "etsy-api",
+ "price_bands": {
+  "physical": {
+   "11x14": {
+    "p25": 0,
+    "median": 0,
+    "p75": 0,
+    "n": 0
+   },
+   "16x20": {
+    "p25": 0,
+    "median": 0,
+    "p75": 0,
+    "n": 0
+   },
+   "all_sizes": {
+    "p25": 14.0,
+    "median": 23.49,
+    "p75": 40.0,
+    "n": 212
+   }
+  },
+  "digital": {
+   "p25": 4.0,
+   "median": 5.99,
+   "p75": 9.16,
+   "n": 154
+  }
+ },
+ "top_tags": [
+  "japanese wall art",
+  "digital download",
+  "anime wall art",
+  "anime poster",
+  "minimalist poster",
+  "anime room decor",
+  "anime",
+  "printable wall art",
+  "minimalist anime",
+  "japanese poster",
+  "japandi wall art",
+  "japanese art",
+  "home decor",
+  "gamer room decor",
+  "wall art",
+  "manga wall art",
+  "japanese decor",
+  "minimalist wall art",
+  "anime wall decor",
+  "asian wall art",
+  "instant download",
+  "anime print",
+  "living room art",
+  "anime decor",
+  "japanese art print",
+  "zen wall art",
+  "japanese anime art",
+  "minimalist",
+  "otaku gift",
+  "gaming room decor"
+ ],
+ "title_patterns": [
+  "Japanese Wall Art ... (Japandi/Elegant/Stunning) style openers",
+  "<Subject> Poster/Printable, <Style> Wall Art, <Hook> Gift (avg title ~107 chars)",
+  "Digital Download / Printable suffix on download listings"
+ ],
+ "rising_concepts": [
+  "japandi",
+  "zen",
+  "japanese wall art",
+  "minimalist manga"
+ ],
+ "own": {
+  "listings": [
+   {
+    "listing_id": 4629258559,
+    "title": "World Tree Printable, Minimalist Giant Tree Wall Art, Subtle Anime Inspired Poster, Fantasy Landscape Art, Digital Download",
+    "views": 0,
+    "favorites": 0,
+    "sales_28d": 0
+   },
+   {
+    "listing_id": 4629268382,
+    "title": "Village Ramen Stand Printable, Minimalist Japanese Street Art, Subtle Anime Inspired Wall Art, Ramen Shop Poster, Digital Download",
+    "views": 0,
+    "favorites": 0,
+    "sales_28d": 0
+   },
+   {
+    "listing_id": 4629258417,
+    "title": "Straw Hat Adrift Printable, Minimalist Ocean Wall Art, Subtle Anime Inspired Poster, Japanese Style Sea Art, Digital Download",
+    "views": 0,
+    "favorites": 0,
+    "sales_28d": 0
+   },
+   {
+    "listing_id": 4629263073,
+    "title": "World Tree Print, Minimalist Giant Tree Wall Art, Subtle Anime Inspired Poster, Fantasy Landscape Art, Adventure Wall Decor",
+    "views": 0,
+    "favorites": 0,
+    "sales_28d": 0
+   },
+   {
+    "listing_id": 4629272902,
+    "title": "Village Ramen Stand Print, Minimalist Japanese Street Art, Subtle Anime Inspired Wall Art, Ramen Shop Poster, Cozy Night Decor",
+    "views": 0,
+    "favorites": 0,
+    "sales_28d": 0
+   },
+   {
+    "listing_id": 4629272816,
+    "title": "Straw Hat Adrift Print, Minimalist Ocean Wall Art, Subtle Anime Inspired Poster, Japanese Style Sea Art, Adventure Decor",
+    "views": 0,
+    "favorites": 0,
+    "sales_28d": 0
+   }
+  ]
+ },
+ "suggestions": [
+  "Test physical price at or just above the physical median (about $29 is inside the p25-p75 band of 14-40); keep margin floor check.",
+  "Add japandi / zen / japanese wall art tags, the most common shared tags, to new listings where honest.",
+  "Next designs: calm Japanese-scene concepts (ramen street, torii, koi, mountain) with one small fan detail; download price near $6 matches the median."
+ ]
+}

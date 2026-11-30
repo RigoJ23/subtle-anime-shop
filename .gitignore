@@ -1,0 +1,17 @@
+# secrets: never commit
+.env
+.env.*
+!.env.example
+.secrets/
+*.token
+token*.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# large generated files (rebuilt from originals by scripts/images.py)
+art/buyer/
+# OS
+.DS_Store

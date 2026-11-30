@@ -1,0 +1,33 @@
+{"ts": "2026-11-30T21:00:27+00:00", "dry_run": true, "event": "etsy.authorized"}
+{"ts": "2026-11-30T21:00:27+00:00", "dry_run": true, "event": "ERROR", "message": "Etsy GET /application/users/me -> 401", "body": "{\"error\":\"Access token is required for this request (requires scope: shops_r).\"}\n"}
+{"ts": "2026-11-30T21:00:57+00:00", "dry_run": true, "event": "etsy.token_refreshed", "refresh_token_rotated": true}
+{"ts": "2026-11-30T21:15:01+00:00", "dry_run": true, "event": "etsy.token_refreshed", "refresh_token_rotated": true}
+{"ts": "2026-11-30T21:15:31+00:00", "dry_run": true, "event": "images.prepared", "design": "straw-hat-adrift", "files": {"11x14": 1.44, "16x20": 2.14, "web": 0.53}}
+{"ts": "2026-11-30T21:15:37+00:00", "dry_run": true, "event": "images.prepared", "design": "village-ramen-stand", "files": {"11x14": 1.34, "16x20": 2.05, "web": 0.41}}
+{"ts": "2026-11-30T21:15:45+00:00", "dry_run": true, "event": "images.prepared", "design": "world-tree", "files": {"11x14": 2.63, "16x20": 4.01, "web": 0.63}}
+{"ts": "2026-11-30T21:15:52+00:00", "dry_run": false, "event": "etsy.draft_created", "design": "straw-hat-adrift", "listing_id": 4629258417}
+{"ts": "2026-11-30T21:15:56+00:00", "dry_run": false, "event": "etsy.draft_files_uploaded", "listing_id": 4629258417, "files": ["StrawHatAdrift_11x14.png", "StrawHatAdrift_16x20.png"]}
+{"ts": "2026-11-30T21:15:58+00:00", "dry_run": false, "event": "etsy.draft_created", "design": "village-ramen-stand", "listing_id": 4629268382}
+{"ts": "2026-11-30T21:16:02+00:00", "dry_run": false, "event": "etsy.draft_files_uploaded", "listing_id": 4629268382, "files": ["VillageRamenStand_11x14.png", "VillageRamenStand_16x20.png"]}
+{"ts": "2026-11-30T21:16:04+00:00", "dry_run": false, "event": "etsy.draft_created", "design": "world-tree", "listing_id": 4629258559}
+{"ts": "2026-11-30T21:16:09+00:00", "dry_run": false, "event": "etsy.draft_files_uploaded", "listing_id": 4629258559, "files": ["WorldTree_11x14.png", "WorldTree_16x20.png"]}
+{"ts": "2026-11-30T21:20:37+00:00", "dry_run": true, "event": "sheet.pending_rows_written", "rows": 3, "status": "Approved", "note": "owner approved in chat"}
+{"ts": "2026-11-30T21:22:15+00:00", "dry_run": false, "event": "printify.published", "product_id": "6b0cad5b66c9fb54120239fc", "design": "straw-hat-adrift"}
+{"ts": "2026-11-30T21:22:15+00:00", "dry_run": false, "event": "printify.published", "product_id": "6b0cad60ef831803ba055a2f", "design": "village-ramen-stand"}
+{"ts": "2026-11-30T21:22:16+00:00", "dry_run": false, "event": "printify.published", "product_id": "6b0cad66d27742f2290114fc", "design": "world-tree"}
+{"ts": "2026-11-30T21:25:21+00:00", "dry_run": false, "event": "etsy.photo_replaced", "listing_id": "4629272816", "removed": 16}
+{"ts": "2026-11-30T21:25:22+00:00", "dry_run": false, "event": "etsy.update_description", "listing_id": "4629258417", "fields": ["description"]}
+{"ts": "2026-11-30T21:25:23+00:00", "dry_run": false, "event": "etsy.activate", "listing_id": "4629258417", "fields": ["state"]}
+{"ts": "2026-11-30T21:25:24+00:00", "dry_run": false, "event": "printify.description_updated", "product_id": "6b0cad5b66c9fb54120239fc"}
+{"ts": "2026-11-30T21:25:25+00:00", "dry_run": false, "event": "etsy.update_description", "listing_id": "4629272816", "fields": ["description"]}
+{"ts": "2026-11-30T21:25:36+00:00", "dry_run": false, "event": "etsy.photo_replaced", "listing_id": "4629272902", "removed": 16}
+{"ts": "2026-11-30T21:25:37+00:00", "dry_run": false, "event": "etsy.update_description", "listing_id": "4629268382", "fields": ["description"]}
+{"ts": "2026-11-30T21:25:38+00:00", "dry_run": false, "event": "etsy.activate", "listing_id": "4629268382", "fields": ["state"]}
+{"ts": "2026-11-30T21:25:39+00:00", "dry_run": false, "event": "printify.description_updated", "product_id": "6b0cad60ef831803ba055a2f"}
+{"ts": "2026-11-30T21:25:40+00:00", "dry_run": false, "event": "etsy.update_description", "listing_id": "4629272902", "fields": ["description"]}
+{"ts": "2026-11-30T21:25:51+00:00", "dry_run": false, "event": "etsy.photo_replaced", "listing_id": "4629263073", "removed": 16}
+{"ts": "2026-11-30T21:25:52+00:00", "dry_run": false, "event": "etsy.update_description", "listing_id": "4629258559", "fields": ["description"]}
+{"ts": "2026-11-30T21:25:53+00:00", "dry_run": false, "event": "etsy.activate", "listing_id": "4629258559", "fields": ["state"]}
+{"ts": "2026-11-30T21:25:54+00:00", "dry_run": false, "event": "printify.description_updated", "product_id": "6b0cad66d27742f2290114fc"}
+{"ts": "2026-11-30T21:25:55+00:00", "dry_run": false, "event": "etsy.update_description", "listing_id": "4629263073", "fields": ["description"]}
+{"ts": "2026-11-30T21:26:11+00:00", "dry_run": true, "event": "launch.published", "designs": ["straw-hat-adrift", "village-ramen-stand", "world-tree"]}

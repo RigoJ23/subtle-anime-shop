@@ -1,0 +1,5 @@
+{"decision": "approve", "reviewer": "store-manager (dry run)",
+ "checks": {"sizes": "3300x4200 + 4800x6000 @300dpi, 1.1 / 1.7 MB", "ipcheck": "pass (DesertWish)", "duplicate": "none in catalog",
+            "style": "frame, keyline, one field colour, line textures, single subject, kanji + seal: all match"},
+ "notes": "Sky texture lines are fainter than the originals; fine for a sample. Would price at defaults: 11x14 $29 (29.0% worst case), 16x20 $36 (33.6%), digital $6.",
+ "redo_allowed": true}

@@ -1,0 +1,20 @@
+# What the agents are learning
+
+Each agent appends at most one short entry per run, only when it learned something or changed how it works.
+Newest at the top. Format:
+
+```
+## YYYY-MM-DD · <agent>
+- Learned: <one line, with the evidence, e.g. "tags with 'japanese wall art' got 3x the views of 'anime room decor' (12 vs 4 views/wk)">
+- Changed: <one line: what it will do differently, and where it wrote that down (file + section)>
+```
+
+Rules: a lesson must come from real data (sales, views, rejections, errors), never a guess.
+A process change that touches a hard rule in CLAUDE.md, prices, or anything buyer-visible beyond tags/descriptions goes to the owner first (Pending Approval, type "process change").
+Lasting changes go into the agent's own playbook section in `data/playbooks/<agent>.md`, so the next run actually uses them.
+
+---
+
+## 2026-11-29 · setup
+- Learned: Printify provider costs differ a lot for 16x20 ($14.64 Today's Graphics vs $19.69 Sensaria); Sensaria would fail the 20% floor at $36.
+- Changed: provider fixed to Today's Graphics in data/config.json; store-manager re-checks costs from the API each time it prices.

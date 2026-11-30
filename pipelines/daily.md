@@ -3,23 +3,10 @@
 Prompt for the daily cloud scheduled task. Read `CLAUDE.md`, then do `pipelines/_setup.md` → Start.
 Keep it small: most days there is nothing to publish and no messages.
 
-## 1. Publish what the owner approved
-Read the *Pending Approval* tab (Sheets connector). Act **only** on rows whose Status cell is exactly `Approved`
-(typed by the owner). Ignore `Waiting`, `Rejected` and anything else. For rows marked `Rejected`, set the catalog status to `rejected` and leave the listings unpublished.
-
-For each Approved **new design** row (in DRY_RUN, every step below only logs what it would do):
-1. Margin gate: `python scripts/pricing.py margin --price <p> --cost <real cost from printify.py costs>` for both sizes. If either fails the floor, don't publish; set Status to `Blocked – margin` and tell the owner.
-2. Physical: `python scripts/printify.py publish --product <printify_product_id> --design <slug>`.
-   Then poll `python scripts/printify.py product --product <id>` (every 30s, up to 10 min) until `external.id` (the Etsy listing id) appears. Save it as `etsy_physical_listing_id`.
-3. Photo: `python scripts/etsy.py replace-photo --listing <physical id> --image <files.web>` (plain art, no mockups).
-4. Digital: `python scripts/etsy.py activate --listing <etsy_digital_listing_id>`.
-5. Cross-links: `python scripts/launch.py crosslink --design <slug> --physical-url https://www.etsy.com/listing/<phys> --digital-url https://www.etsy.com/listing/<dig>`
-   then `etsy.py set-description` on both listings with the two files, and `printify.py set-description` on the product with the physical file.
-6. Catalog: status `live`, ids, links, `published_at`. Sheet: Status → `Published`, add the row to the *Catalog* tab
-   (Design, Slug, Anime (internal), Physical link, Digital link, 11x14, 16x20, Digital, Printify product, Published).
-
-For Approved **change** rows (title / photo / price change), apply exactly the proposed "after" value.
-A price change must pass `pricing.py check-change` and `pricing.py margin`. Then set Status to `Done`.
+## 1. Publishing: done by GitHub Actions, not here
+The workflow `.github/workflows/live.yml` (10am Pacific) publishes rows the owner marked `Approved`, marks `Rejected` designs in the catalog,
+and sets rows to `Published` or `Blocked – margin`. Don't run any publish, activate or set-description commands.
+Just read the *Pending Approval* tab and mention any `Blocked – margin` rows in the email (step 4).
 
 ## 2. order-checker subagent
 ## 3. customer-support subagent

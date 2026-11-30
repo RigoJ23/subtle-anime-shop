@@ -7,7 +7,7 @@
       "collection": "Collection 01",
       "anime_internal": "One Piece",
       "concept_internal": "Straw Hat Adrift (One Piece)",
-      "status": "launch-drafts",
+      "status": "approved",
       "files": {
         "originals": {
           "11x14": "art/originals/1_OnePiece_Adrift_11x14.png",
@@ -74,7 +74,7 @@
       "collection": "Collection 01",
       "anime_internal": "Naruto",
       "concept_internal": "Village Ramen Stand (Naruto)",
-      "status": "launch-drafts",
+      "status": "approved",
       "files": {
         "originals": {
           "11x14": "art/originals/2_Naruto_VillageRamen_11x14.png",
@@ -141,7 +141,7 @@
       "collection": "Collection 01",
       "anime_internal": "Hunter x Hunter",
       "concept_internal": "World Tree (Hunter x Hunter)",
-      "status": "launch-drafts",
+      "status": "approved",
       "files": {
         "originals": {
           "11x14": "art/originals/3_HxH_WorldTree_11x14.png",

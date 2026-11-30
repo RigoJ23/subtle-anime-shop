@@ -1,8 +1,8 @@
 """Etsy Open API v3 helper.
 
 Auth model:
-  * x-api-key "keystring:shared_secret" is a network secret injected by the cloud proxy for api.etsy.com.
-    We send a placeholder that the proxy overwrites.
+  * x-api-key "keystring:shared_secret" comes from the ETSY_API_KEY environment variable. It must NOT be a
+    network secret: the cloud proxy strips our Authorization header on hosts that have one.
   * The OAuth access token lasts 1 hour. Every refresh returns a NEW refresh token (90-day life),
     so the latest refresh token must be saved after every refresh. The working copy is
     .secrets/etsy_token.json (gitignored); the durable copy is the private "Token Store" Google Sheet,
@@ -52,8 +52,11 @@ def keystring():
 
 
 def api_key_header():
-    # Format is keystring:shared_secret. The proxy overwrites this placeholder with the real value.
-    return {"x-api-key": os.environ.get("ETSY_API_KEY", "proxy-injected"), "User-Agent": "SubtleAnimeArt-shop-agent"}
+    # Format is keystring:shared_secret, from the environment (never logged).
+    k = os.environ.get("ETSY_API_KEY", "").strip()
+    if ":" not in k:
+        die("ETSY_API_KEY is not set as keystring:shared_secret (environment variable on the cloud environment)")
+    return {"x-api-key": k, "User-Agent": "SubtleAnimeArt-shop-agent"}
 
 
 def read_token():

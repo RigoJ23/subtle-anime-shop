@@ -24,7 +24,7 @@ Nothing else ever goes live by itself. Tag and description tweaks on live listin
 - Every time the agents renew, Etsy hands back a **new renewal ticket**, and the old one should be treated as used up.
 - The cloud runs can't edit their own secret settings, so the latest ticket has to live somewhere they can both read and write. That's a separate, private Google Sheet, **SubtleAnimeArt – Token Store** (one cell, `token!A2`). Only you can see it. Never share it.
 - Each run reads the ticket from that sheet, renews it, and writes the new ticket back right away. Daily runs keep it fresh, so you only log in again if the shop goes 90 days with no runs, or if a save fails (the daily email will tell you).
-- Your Etsy **shared secret** never goes in the sheet or the repo. It lives only as a network secret that the cloud adds to Etsy requests, so a leaked ticket alone can't call the API.
+- Your Etsy **shared secret** never goes in the sheet or the repo. It lives only in the cloud environment's settings (`ETSY_API_KEY`), so a leaked ticket alone can't call the API.
 
 One-time login (after the keys are added):
 ```bash
@@ -35,7 +35,7 @@ Open the printed link, approve, and paste the address you land on back into chat
 ## Keys checklist (one time)
 1. **Printify**: done. The API token is saved as a network secret for `api.printify.com` in the cloud environment **subtle-anime-shop**.
 2. **Etsy app**: at etsy.com/developers → Your Apps, check the app is **active** (personal access is enough for your own shop). Add this callback URL: `https://localhost:3003/oauth/redirect`.
-3. **Etsy key**: add a network secret for host `api.etsy.com`, header `x-api-key`, value `keystring:shared_secret` (both from Your Apps, joined by a colon). Do it in the environment's settings, or ask Claude to open the secure form.
+3. **Etsy key**: add the environment variable `ETSY_API_KEY` = `keystring:shared_secret` (both from Your Apps, joined by a colon) in the environment's settings. Don't save it as a network secret for `api.etsy.com`: the cloud proxy then removes the login token from Etsy requests.
 4. **Etsy keystring**: add the environment variable `ETSY_KEYSTRING` = your keystring (that's the public client ID, not the secret).
 5. **Report email**: add the environment variable `REPORT_EMAIL` = the address for reports.
 6. **Google**: nothing to add. The runs use the Gmail, Google Sheets and Google Drive connectors attached to the scheduled tasks.

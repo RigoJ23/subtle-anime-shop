@@ -28,8 +28,8 @@
     "max_price_change_pct": 0.2
   },
   "etsy": {
-    "shop_id": null,
-    "user_id": null,
+    "shop_id": 69415110,
+    "user_id": 1053238413,
     "digital_taxonomy_name": "Digital Prints",
     "digital_taxonomy_id": null,
     "shop_section_title": "Collection 01",

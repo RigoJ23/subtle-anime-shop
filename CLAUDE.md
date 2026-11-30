@@ -33,7 +33,8 @@ The two scheduled cloud runs follow `pipelines/weekly.md` and `pipelines/daily.m
 - Read-only calls (GET requests, Printify cost lookups) are allowed in dry-run.
 
 ## Secrets
-- Never in the repo. The Printify token and the Etsy `keystring:shared_secret` are network secrets that the cloud proxy injects for `api.printify.com` / `api.etsy.com`. Scripts send the placeholder `proxy-injected`.
+- Never in the repo. The Printify token is a network secret the cloud proxy injects for `api.printify.com` (scripts send the placeholder `proxy-injected`).
+- The Etsy app key (`keystring:shared_secret`) is the environment variable `ETSY_API_KEY`, **not** a network secret: the proxy strips our own `Authorization` header on any host that has a network secret, and Etsy needs both the app key and the hourly OAuth token. Never print `ETSY_API_KEY`.
 - The Etsy refresh token rotates. It lives in the private Google Sheet "SubtleAnimeArt – Token Store" (id in `data/config.json`), cell `token!A2`. See `README.md` → "Etsy login".
   The local working copy is `.secrets/etsy_token.json` (gitignored). Never print a token in a log, commit, report or chat message.
 

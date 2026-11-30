@@ -223,13 +223,13 @@
       "collection": "Collection 01",
       "anime_internal": "Dragon Ball Z",
       "concept_internal": "Desert Glow (Dragon Ball Z)",
-      "status": "pending-approval",
+      "status": "rejected",
       "files": {
         "pending": {
-          "11x14": "art/pending/desert-glow/DesertGlow_11x14.png",
-          "16x20": "art/pending/desert-glow/DesertGlow_16x20.png"
+          "11x14": "art/rejected/desert-glow/DesertGlow_11x14.png",
+          "16x20": "art/rejected/desert-glow/DesertGlow_16x20.png"
         },
-        "web": "art/web/DesertGlow_web.jpg",
+        "web": "art/rejected/desert-glow/DesertGlow_web.jpg",
         "buyer": {
           "11x14": "art/buyer/DesertGlow_11x14.png",
           "16x20": "art/buyer/DesertGlow_16x20.png"
@@ -294,7 +294,9 @@
           ],
           "description": "Seven small golden orbs resting along a dune ridge under a full moon, like a handful of wishes someone left behind.\n\nA deep navy sky, soft plum dunes and warm gold highlights keep this one calm and quiet, with plenty of open space. Most people will see a peaceful desert night. Fans will know exactly what those glowing stones are.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
         }
-      }
+      },
+      "rejected_reason": "Owner rejected 2026-11-30: too bare to tell which anime it's from, and same navy/sage colors as earlier pieces.",
+      "rejected_at": "2026-11-30"
     },
     {
       "slug": "three-posts",
@@ -303,13 +305,13 @@
       "collection": "Collection 01",
       "anime_internal": "Naruto",
       "concept_internal": "Three Posts (Naruto)",
-      "status": "pending-approval",
+      "status": "rejected",
       "files": {
         "pending": {
-          "11x14": "art/pending/three-posts/ThreePosts_11x14.png",
-          "16x20": "art/pending/three-posts/ThreePosts_16x20.png"
+          "11x14": "art/rejected/three-posts/ThreePosts_11x14.png",
+          "16x20": "art/rejected/three-posts/ThreePosts_16x20.png"
         },
-        "web": "art/web/ThreePosts_web.jpg",
+        "web": "art/rejected/three-posts/ThreePosts_web.jpg",
         "buyer": {
           "11x14": "art/buyer/ThreePosts_11x14.png",
           "16x20": "art/buyer/ThreePosts_16x20.png"
@@ -374,7 +376,9 @@
           ],
           "description": "Three plain wooden posts standing in an empty meadow, with a single red leaf drifting past.\n\nSoft sage and forest greens, clean lines and lots of open sky make this a restful landscape. It works as a quiet nature print for any room, and fans of the series will recognise the spot right away.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
         }
-      }
+      },
+      "rejected_reason": "Owner rejected 2026-11-30: too bare to tell which anime it's from, and same navy/sage colors as earlier pieces.",
+      "rejected_at": "2026-11-30"
     }
   ]
 }

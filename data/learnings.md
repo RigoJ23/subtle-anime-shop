@@ -15,6 +15,10 @@ Lasting changes go into the agent's own playbook section in `data/playbooks/<age
 
 ---
 
+## 2026-11-30 · artist
+- Learned: owner feedback on the first test-run pieces (Desert Glow, Three Posts): too bare to tell which anime they're from, and every piece so far uses the same navy/sage colors.
+- Changed: style-guide.md now has a palette library with a rotate rule and a "subtle but recognizable" rule (hero subject + 2–3 fan clues); artist.md and store-manager.md check both (concept.md gains palette_family and fan_clues).
+
 ## 2026-11-29 · setup
 - Learned: Printify provider costs differ a lot for 16x20 ($14.64 Today's Graphics vs $19.69 Sensaria); Sensaria would fail the 20% floor at $36.
 - Changed: provider fixed to Today's Graphics in data/config.json; store-manager re-checks costs from the API each time it prices.

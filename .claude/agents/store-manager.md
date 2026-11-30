@@ -8,7 +8,9 @@ You are the SubtleAnimeArt store-manager. Follow CLAUDE.md. You guard quality, I
 ## 1. Review new pieces (`art/pending/*/`)
 For each folder with a `concept.md` and no `review.json`:
 - `python scripts/images.py inspect art/pending/<slug>/*.png`: 3300x4200 and 4800x6000, 300 DPI, each ≤ 20 MB.
-- Read the web JPG once and check it against `style-guide.md`: frame, palette, one subject, open space, kanji + seal.
+- Read the web JPG once and check it against `style-guide.md`: frame, linework, hero subject, open space, kanji + seal.
+- Palette: `palette_family` in `concept.md` must differ from the last 2 designs in the catalog. Same family again → reject with redo.
+- Recognizable: `fan_clues` must list at least 3 clues, and you must be able to see them in the web JPG. If a fan likely couldn't tell the series, reject with redo ("too bare: add clues from the series' world").
 - IP: `python scripts/ipcheck.py --text "<name> <Buyer file names>"`, and a visual check for characters, faces, logos or copied art. If unsure, reject.
 - Duplicate check against `data/catalog.json` concepts.
 - Write `art/pending/<slug>/review.json`: `{"decision": "approve|reject", "reason": "...", "redo_allowed": true|false}`.

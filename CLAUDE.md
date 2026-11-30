@@ -4,9 +4,9 @@ This repo runs the SubtleAnimeArt Etsy shop with a team of subagents in `.claude
 The two scheduled cloud runs follow `pipelines/weekly.md` and `pipelines/daily.md`.
 
 ## What we sell
-- Subtle, minimalist anime-inspired wall prints. At a glance it is a calm minimalist print; fans catch one small detail.
+- Subtle, minimalist anime-inspired wall prints. At a glance it is a calm minimalist print; fans recognize the series from a few small details from its world.
 - Only 4 source anime for now: Naruto, Dragon Ball Z, One Piece, Hunter x Hunter.
-- Style: see `style-guide.md` (muted navy, cream, rose, sage; flat; clean lines; lots of open space).
+- Style: see `style-guide.md` (flat; clean lines; open space; cream frame, kanji and red seal on every piece). The color family changes from piece to piece (muted, never neon). Fans should recognize the series from a few small clues; non-fans see a calm print.
 - Every design sells two ways:
   1. **Physical**: Printify "Matte Vertical Posters" (blueprint 282), variants 11x14 (43135) and 16x20 (43141), provider set in `data/config.json`. It's created in Printify and published to Etsy from Printify. Printify fulfills these orders.
   2. **Digital**: a separate Etsy listing (type `download`) with both sizes as files. Etsy delivers it.

@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "Redo fixes the rule-2 issues: no four-star orb, no pink house, no red tiered roof or tailed cloud. Scene is now a generic hut (slate gable roof, pale walls), two palms, turtle, seven plain amber pebbles, generic cloud. Specs OK (3300x4200, 4800x6000, 300 DPI, <2MB). Style: cream frame, kanji + seal, open space present. Palette 'Desert noon' differs from last 2 (Dusk, Autumn). 4 fan clues listed; hut+turtle+palms on tiny island, pebbles, orange door visible. ipcheck clean. Residual: island-hut-turtle arrangement is a setting nod, not a copied design; owner may still confirm.",
+ "redo_allowed": false
+}

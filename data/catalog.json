@@ -545,6 +545,171 @@
         }
       },
       "printify_product_id": "6b0df8a37d7e816e1103144d"
+    },
+    {
+      "slug": "autumn-rooftops",
+      "number": 8,
+      "name": "Autumn Rooftops",
+      "collection": "Collection 01",
+      "anime_internal": "Naruto",
+      "concept_internal": "Autumn Rooftops (Naruto)",
+      "status": "pending-approval",
+      "palette_family": "Autumn",
+      "concept": "The hidden village's rooftops on an autumn afternoon with its red-striped water tower, round tower building, cliff wall with four rounded bosses, utility poles and drifting leaves.",
+      "files": {
+        "pending": {
+          "11x14": "art/pending/autumn-rooftops/AutumnRooftops_11x14.png",
+          "16x20": "art/pending/autumn-rooftops/AutumnRooftops_16x20.png"
+        },
+        "web": "art/web/AutumnRooftops_web.jpg",
+        "buyer": {
+          "11x14": "art/buyer/AutumnRooftops_11x14.png",
+          "16x20": "art/buyer/AutumnRooftops_16x20.png"
+        }
+      },
+      "prices": {
+        "11x14": 29.0,
+        "16x20": 36.0,
+        "digital": 6.0
+      },
+      "costs": {
+        "11x14": 13.03,
+        "16x20": 14.64
+      },
+      "costs_note": "Live Printify API read 2026-12-06 from product 6b0cad66d27742f2290114fc (blueprint 282, provider 234); re-check after listing-creator saves the new product.",
+      "margin_check": {
+        "11x14": {
+          "passes_floor": true,
+          "worst_case_pct": 29.0
+        },
+        "16x20": {
+          "passes_floor": true,
+          "worst_case_pct": 33.6
+        }
+      },
+      "listing": {
+        "physical": {
+          "title": "Autumn Rooftops Print, Minimalist Village Skyline Wall Art, Subtle Anime Inspired Poster, Japanese Style Autumn Art, Cozy Fall Decor",
+          "tags": [
+            "subtle anime art",
+            "minimalist anime",
+            "autumn rooftop print",
+            "water tower art",
+            "anime room decor",
+            "japanese wall art",
+            "minimalist poster",
+            "fall wall art",
+            "anime gift for him",
+            "japanese town art",
+            "autumn leaves print",
+            "matte art print",
+            "japandi wall art"
+          ],
+          "description": "A quiet hill town on an autumn afternoon, with a striped water tower on the roofline and leaves blowing past the wires.\n\nWarm ochre sky, rust cliffs and dark bark rooftops, with clean lines and open space around the tower. It reads as a calm fall cityscape, and fans will spot the small details in the skyline and the cliff behind it.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nDetails\n• Printed on premium matte paper, so there's no glare behind frame glass\n• Sizes: 11x14 or 16x20 (choose above)\n• Frame not included\n• Printed to order and shipped in protective packaging\n\nWant to print it yourself? This design is also available as a digital download in my shop. [link to the digital listing]\n\nDesigned by me using AI tools as part of my process."
+        },
+        "digital": {
+          "title": "Autumn Rooftops Printable, Minimalist Village Skyline Wall Art, Subtle Anime Inspired Poster, Japanese Style Autumn Art, Digital Download",
+          "tags": [
+            "subtle anime art",
+            "minimalist anime",
+            "autumn rooftop print",
+            "water tower art",
+            "anime room decor",
+            "japanese wall art",
+            "minimalist poster",
+            "fall wall art",
+            "anime gift for him",
+            "japanese town art",
+            "autumn leaves print",
+            "printable wall art",
+            "japandi wall art"
+          ],
+          "description": "A quiet hill town on an autumn afternoon, with a striped water tower on the roofline and leaves blowing past the wires.\n\nWarm ochre sky, rust cliffs and dark bark rooftops, with clean lines and open space around the tower. It reads as a calm fall cityscape, and fans will spot the small details in the skyline and the cliff behind it.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
+        }
+      }
+    },
+    {
+      "slug": "island-house",
+      "number": 9,
+      "name": "Island House",
+      "collection": "Collection 01",
+      "anime_internal": "Dragon Ball Z",
+      "concept_internal": "Island House (Dragon Ball Z)",
+      "status": "pending-approval",
+      "palette_family": "Desert noon",
+      "concept": "A lone beach hut with two palms on a tiny round island in open noon sea, a small sea turtle resting on the sand, a row of seven plain amber pebbles at the waterline and a single drifting cloud (hermit's-island setting).",
+      "files": {
+        "pending": {
+          "11x14": "art/pending/island-house/IslandHouse_11x14.png",
+          "16x20": "art/pending/island-house/IslandHouse_16x20.png"
+        },
+        "web": "art/web/IslandHouse_web.jpg",
+        "buyer": {
+          "11x14": "art/buyer/IslandHouse_11x14.png",
+          "16x20": "art/buyer/IslandHouse_16x20.png"
+        }
+      },
+      "prices": {
+        "11x14": 29.0,
+        "16x20": 36.0,
+        "digital": 6.0
+      },
+      "costs": {
+        "11x14": 13.03,
+        "16x20": 14.64
+      },
+      "costs_note": "Live Printify API read 2026-12-06 from product 6b0cad60ef831803ba055a2f (blueprint 282, same provider as live designs); re-check after listing-creator saves the new product.",
+      "margin_check": {
+        "11x14": {
+          "passes_floor": true,
+          "worst_case_pct": 29.0
+        },
+        "16x20": {
+          "passes_floor": true,
+          "worst_case_pct": 33.6
+        }
+      },
+      "redo_count": 1,
+      "listing": {
+        "physical": {
+          "title": "Island House Print, Minimalist Beach Hut Wall Art, Subtle Anime Inspired Poster, Japanese Style Seascape, Calm Ocean Decor",
+          "tags": [
+            "subtle anime art",
+            "minimalist anime",
+            "island house print",
+            "beach hut art",
+            "anime room decor",
+            "japanese wall art",
+            "minimalist poster",
+            "sea turtle print",
+            "anime gift for him",
+            "ocean wall art",
+            "coastal wall art",
+            "matte art print",
+            "zen wall art"
+          ],
+          "description": "A little hut and two palms on a tiny island in open water, with a turtle resting on the sand and a row of amber pebbles by the waves.\n\nSoft sky blues, warm sand and one small orange door, with lots of open sea around it. It works as a calm noon seascape, and fans will notice the small details on the shore.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nDetails\n• Printed on premium matte paper, so there's no glare behind frame glass\n• Sizes: 11x14 or 16x20 (choose above)\n• Frame not included\n• Printed to order and shipped in protective packaging\n\nWant to print it yourself? This design is also available as a digital download in my shop. [link to the digital listing]\n\nDesigned by me using AI tools as part of my process."
+        },
+        "digital": {
+          "title": "Island House Printable, Minimalist Beach Hut Wall Art, Subtle Anime Inspired Poster, Japanese Style Seascape, Digital Download",
+          "tags": [
+            "subtle anime art",
+            "minimalist anime",
+            "island house print",
+            "beach hut art",
+            "anime room decor",
+            "japanese wall art",
+            "minimalist poster",
+            "sea turtle print",
+            "anime gift for him",
+            "ocean wall art",
+            "coastal wall art",
+            "printable wall art",
+            "zen wall art"
+          ],
+          "description": "A little hut and two palms on a tiny island in open water, with a turtle resting on the sand and a row of amber pebbles by the waves.\n\nSoft sky blues, warm sand and one small orange door, with lots of open sea around it. It works as a calm noon seascape, and fans will notice the small details on the shore.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
+        }
+      }
     }
   ]
 }

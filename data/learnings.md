@@ -15,6 +15,10 @@ Lasting changes go into the agent's own playbook section in `data/playbooks/<age
 
 ---
 
+## 2026-12-06 · artist
+- Learned: store-manager rejected Island House (rule 2) because the amber orb with four red stars plus pink red-roofed house, turtle and golden tailed cloud together copied series elements; a style-guide "telltale detail" (stars in orbs) was still read as a reproduced icon.
+- Changed: no star markings on orbs and no series-specific color/shape combos for houses or clouds; use plain shapes plus number/color nods instead (data/playbooks/artist.md).
+
 ## 2026-11-30 · artist
 - Learned: `python scripts/images.py render` failed with "cannot import name '_imaging' from 'PIL'" (default `python` is 3.11 but the installed Pillow is built for 3.13); `/usr/bin/python3` (3.13) rendered both designs fine.
 - Changed: render with `/usr/bin/python3 scripts/images.py render ...` if plain `python` hits the PIL import error (data/playbooks/artist.md).

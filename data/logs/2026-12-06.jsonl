@@ -1,0 +1,2 @@
+{"ts": "2026-12-06T15:53:28+00:00", "dry_run": true, "event": "etsy.token_refreshed", "refresh_token_rotated": true}
+{"agent": "researcher", "action": "skip tracker sheet write (DRY_RUN)", "file": "data/research/2026-12-06.md"}

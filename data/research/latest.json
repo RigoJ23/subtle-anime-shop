@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-06",
  "source": "etsy-api",
  "price_bands": {
   "physical": {
@@ -16,71 +16,79 @@
     "n": 0
    },
    "all_sizes": {
-    "p25": 14.5,
-    "median": 22.38,
-    "p75": 40.0,
-    "n": 202
+    "p25": 14.99,
+    "median": 24.4,
+    "p75": 45.0,
+    "n": 217
    }
   },
   "digital": {
-   "p25": 4.0,
-   "median": 6.0,
-   "p75": 9.99,
-   "n": 174
+   "p25": 4.7,
+   "median": 6.9,
+   "p75": 10.99,
+   "n": 162
   }
  },
  "top_tags": [
   "japanese wall art",
-  "japandi wall art",
   "digital download",
-  "printable wall art",
-  "zen wall art",
-  "minimalist poster",
+  "japandi wall art",
+  "anime wall art",
   "anime poster",
   "japanese poster",
-  "anime wall art",
-  "zen wall decor",
-  "anime",
-  "neutral wall art",
-  "minimalist art",
+  "minimalist poster",
+  "printable wall art",
+  "set of 3 prints",
   "japanese decor",
-  "minimalist wall art",
   "asian wall art",
-  "wabi sabi decor",
-  "japandi decor",
-  "instant download",
-  "minimalist anime",
+  "zen wall art",
+  "anime",
+  "zen wall decor",
   "japanese art",
-  "japanese art print",
+  "minimalist anime",
+  "koi fish wall art",
   "home decor",
   "asian wall decor",
   "wall art",
+  "instant download",
+  "japanese art print",
+  "anime room decor",
   "living room art",
-  "zen home decor",
-  "anime print",
-  "zen decor",
-  "anime room decor"
+  "minimalist wall art",
+  "japandi decor",
+  "gallery wall set",
+  "japanese landscape",
+  "japanese print",
+  "koi fish art"
  ],
  "title_patterns": [
-  "'Japandi Wall Art' lead (30 of 376 titles start with it)",
-  "'Japanese Wall Art ...' lead",
-  "'Set of 3' bundles",
-  "'<Subject> Poster, <style> Wall Art, Minimalist Anime Print, <fan> Gift' (title length median ~112 chars)"
+  "'Koi Fish Japanese Wall Art ...' lead (23 of 379)",
+  "'Japanese Wall Art Print ...' lead",
+  "'Set of 3 Japanese Landscape ...' bundles",
+  "'<Subject> Poster, <style> Wall Art, Minimalist Anime Print, <fan> Gift' (median title length 115 chars)"
  ],
  "rising_concepts": [
   "japandi",
   "zen",
-  "wabi sabi",
-  "japanese wall art",
   "koi",
-  "set of 3 scenery prints"
+  "set of 3 scenery prints",
+  "mountain/fuji",
+  "wabi sabi",
+  "gallery wall set"
  ],
  "own": {
   "listings": [
    {
+    "listing_id": 4629272816,
+    "title": "Straw Hat Adrift Print, Minimalist Ocean Wall Art, Subtle Anime Inspired Poster, Japanese Style Sea Art, Adventure Decor",
+    "views": 7,
+    "favorites": 0,
+    "sales_28d": 0
+   },
+   {
     "listing_id": 4629258559,
     "title": "World Tree Printable, Minimalist Giant Tree Wall Art, Subtle Anime Inspired Poster, Fantasy Landscape Art, Digital Download",
-    "views": 0,
+    "views": 1,
     "favorites": 0,
     "sales_28d": 0
    },
@@ -111,19 +119,12 @@
     "views": 0,
     "favorites": 0,
     "sales_28d": 0
-   },
-   {
-    "listing_id": 4629272816,
-    "title": "Straw Hat Adrift Print, Minimalist Ocean Wall Art, Subtle Anime Inspired Poster, Japanese Style Sea Art, Adventure Decor",
-    "views": 0,
-    "favorites": 0,
-    "sales_28d": 0
    }
   ]
  },
  "suggestions": [
-  "Keep physical test price near the all-size median ($22) to $29 (p25-p75 14.5-40); margin floor check applies; sizes are not in API data, so no 11x14/16x20 split.",
-  "Lean on japandi/zen/wabi sabi/japanese wall art tags (top shared tags) where honest; try a 'Set of 3' bundle of calm scenes (strong favorites).",
-  "Digital near $6 median; koi / Japanese-scene concepts with one small fan clue, in rotated palettes."
+  "Koi fish is the most crowded niche (23 of 379 titles lead with 'koi fish japanese wall art'); enter only with a distinct calm concept plus one small fan clue, in a rotated palette.",
+  "Try a 'Set of 3' calm-scene bundle (54 listings mention it; a physical 3-set sold best at $33.99 with 1.5k favorites). Mountain/Fuji/torii scenes pair well; check margin floor via pricing.py.",
+  "Price physical near the median ($24) and digital near $6.90 (p25-p75: 15-45 / 4.70-11); keep japandi/zen/wabi sabi/japanese wall art tags where honest."
  ]
 }

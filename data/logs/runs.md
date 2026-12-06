@@ -13,3 +13,5 @@
 - Research: 379 comps (physical median $24.40, download $6.90); 6 live listings, 8 views, 0 sales. Etsy login renewed, token saved.
 - Art: autumn-rooftops (Naruto, Autumn) approved; island-house (DBZ, Desert noon) rejected for rule 2 (four-star orb), redone once, then approved. Both $29/$36/$6 (29.0%/33.6% worst case). Would-create 2 Printify products, 2 digital drafts, 2 Pending Approval rows, plus Straw Hat tag/title tune-up proposals.
 - Report: data/logs/weekly-2026-12-06.md; email saved as a Gmail draft. Flag: style-guide.md still allows "stars in amber orbs" (contradicts rule 2). Failures: none.
+
+- 2026-12-06 (owner chat): published Tangerine Hill, Twilight Pier, Island House (physical + digital, cross-linked). Island House Printify product created. Etsy token rotated and saved.

@@ -22,3 +22,32 @@
 {"ts": "2026-12-06T16:02:29+00:00", "dry_run": true, "event": "DRY_RUN_SKIPPED", "action": "sheet.append", "tab": "Pending Approval", "type": "title change", "listing_id": 4629258417, "before": "Straw Hat Adrift ...", "after": "Adrift Hat Print/Printable, Minimalist Ocean Wall Art, ... (drop 'Straw Hat' from the name)", "reason": "researcher flagged 'Straw Hat' as IP-adjacent; ipcheck allows it, owner to decide"}
 {"ts": "2026-12-06T17:00:00+00:00", "dry_run": true, "event": "DRY_RUN_SKIPPED", "action": "sheet.append", "agent": "store-manager", "tab": "Weekly Summary", "row": ["2026-12-06", 0, 0, 0, "", "none (no sales; most views: Straw Hat Adrift physical, 7)", "none (no sales; 0-view listings: Village Ramen Stand, World Tree, Straw Hat digital)", "tangerine-hill, twilight-pier, autumn-rooftops, island-house (+ Straw Hat title change)", "1) Approve 4 waiting designs and Straw Hat title/tag changes; 2) Fix style-guide stars-in-orbs lines vs rule 2; 3) Test a Set of 3 calm-scene bundle"], "note": "cols: Week, Orders, Revenue, Profit, Margin % (blank), Best, Worst, Waiting for approval, Suggestions"}
 {"ts": "2026-12-06T16:03:46+00:00", "dry_run": true, "event": "DRY_RUN_SKIPPED", "action": "gmail.send", "to": "REPORT_EMAIL", "subject": "SubtleAnimeArt weekly – 2026-12-06: $0 revenue, 4 waiting for you", "saved_as": "gmail draft", "inline_images": 4}
+{"ts": "2026-12-06T16:38:26+00:00", "dry_run": true, "event": "etsy.token_refreshed", "refresh_token_rotated": true}
+{"ts": "2026-12-06T16:38:46+00:00", "dry_run": true, "event": "images.prepared", "design": "tangerine-hill", "files": {"11x14": 0.84, "16x20": 1.29, "web": 0.19}}
+{"ts": "2026-12-06T16:38:51+00:00", "dry_run": true, "event": "images.prepared", "design": "twilight-pier", "files": {"11x14": 0.66, "16x20": 0.97, "web": 0.19}}
+{"ts": "2026-12-06T16:38:55+00:00", "dry_run": true, "event": "images.prepared", "design": "island-house", "files": {"11x14": 0.78, "16x20": 1.35, "web": 0.2}}
+{"ts": "2026-12-06T16:39:04+00:00", "dry_run": false, "event": "etsy.draft_created", "design": "tangerine-hill", "listing_id": 4633759312}
+{"ts": "2026-12-06T16:39:08+00:00", "dry_run": false, "event": "etsy.draft_files_uploaded", "listing_id": 4633759312, "files": ["TangerineHill_11x14.png", "TangerineHill_16x20.png"]}
+{"ts": "2026-12-06T16:39:18+00:00", "dry_run": false, "event": "etsy.draft_created", "design": "twilight-pier", "listing_id": 4633759462}
+{"ts": "2026-12-06T16:39:21+00:00", "dry_run": false, "event": "etsy.draft_files_uploaded", "listing_id": 4633759462, "files": ["TwilightPier_11x14.png", "TwilightPier_16x20.png"]}
+{"ts": "2026-12-06T16:39:23+00:00", "dry_run": false, "event": "etsy.draft_created", "design": "island-house", "listing_id": 4633753477}
+{"ts": "2026-12-06T16:39:26+00:00", "dry_run": false, "event": "etsy.draft_files_uploaded", "listing_id": 4633753477, "files": ["IslandHouse_11x14.png", "IslandHouse_16x20.png"]}
+{"ts": "2026-12-06T16:39:37+00:00", "dry_run": false, "event": "printify.product_created", "design": "island-house", "product_id": "6b158fc8ee66136f5310047c"}
+{"ts": "2026-12-06T16:40:07+00:00", "dry_run": false, "event": "printify.published", "product_id": "6b0df89ef8e9f21d2b079e21", "design": "tangerine-hill"}
+{"ts": "2026-12-06T16:40:08+00:00", "dry_run": false, "event": "printify.published", "product_id": "6b0df8a37d7e816e1103144d", "design": "twilight-pier"}
+{"ts": "2026-12-06T16:40:09+00:00", "dry_run": false, "event": "printify.published", "product_id": "6b158fc8ee66136f5310047c", "design": "island-house"}
+{"ts": "2026-12-06T16:44:22+00:00", "dry_run": false, "event": "etsy.photo_replaced", "listing_id": "4633760168", "removed": 16}
+{"ts": "2026-12-06T16:44:33+00:00", "dry_run": false, "event": "etsy.photo_replaced", "listing_id": "4633760222", "removed": 16}
+{"ts": "2026-12-06T16:44:44+00:00", "dry_run": false, "event": "etsy.photo_replaced", "listing_id": "4633760290", "removed": 16}
+{"ts": "2026-12-06T16:44:45+00:00", "dry_run": false, "event": "etsy.activate", "listing_id": "4633759312", "fields": ["state"]}
+{"ts": "2026-12-06T16:44:46+00:00", "dry_run": false, "event": "etsy.activate", "listing_id": "4633759462", "fields": ["state"]}
+{"ts": "2026-12-06T16:44:47+00:00", "dry_run": false, "event": "etsy.activate", "listing_id": "4633753477", "fields": ["state"]}
+{"ts": "2026-12-06T16:45:05+00:00", "dry_run": false, "event": "etsy.update_description", "listing_id": "4633760168", "fields": ["description"]}
+{"ts": "2026-12-06T16:45:05+00:00", "dry_run": false, "event": "etsy.update_description", "listing_id": "4633759312", "fields": ["description"]}
+{"ts": "2026-12-06T16:45:06+00:00", "dry_run": false, "event": "etsy.update_description", "listing_id": "4633760222", "fields": ["description"]}
+{"ts": "2026-12-06T16:45:07+00:00", "dry_run": false, "event": "etsy.update_description", "listing_id": "4633759462", "fields": ["description"]}
+{"ts": "2026-12-06T16:45:08+00:00", "dry_run": false, "event": "etsy.update_description", "listing_id": "4633760290", "fields": ["description"]}
+{"ts": "2026-12-06T16:45:09+00:00", "dry_run": false, "event": "etsy.update_description", "listing_id": "4633753477", "fields": ["description"]}
+{"ts": "2026-12-06T16:45:10+00:00", "dry_run": false, "event": "printify.description_updated", "product_id": "6b0df89ef8e9f21d2b079e21"}
+{"ts": "2026-12-06T16:45:11+00:00", "dry_run": false, "event": "printify.description_updated", "product_id": "6b0df8a37d7e816e1103144d"}
+{"ts": "2026-12-06T16:45:12+00:00", "dry_run": false, "event": "printify.description_updated", "product_id": "6b158fc8ee66136f5310047c"}

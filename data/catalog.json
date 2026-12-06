@@ -387,7 +387,7 @@
       "collection": "Collection 01",
       "anime_internal": "One Piece",
       "concept_internal": "Tangerine Hill (One Piece)",
-      "status": "pending-approval",
+      "status": "live",
       "palette_family": "Sunrise",
       "concept": "A seaside tangerine orchard at sunrise, the navigator's home-village orchard, with a straw hat with a red band left on the fence, a red pinwheel in the grass and a small caravel with a curled ram-horn prow on the horizon.",
       "files": {
@@ -461,7 +461,14 @@
           "description": "A tangerine orchard on a hill by the sea at sunrise, with a straw hat left on the fence and a small ship out on the horizon.\n\nWarm peach and soft orange tones, clean linework and plenty of open sky keep this one calm and bright. Fans will spot the small details in the grass and on the water. Everyone else just sees a gentle sunrise landscape.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
         }
       },
-      "printify_product_id": "6b0df89ef8e9f21d2b079e21"
+      "printify_product_id": "6b0df89ef8e9f21d2b079e21",
+      "etsy_digital_listing_id": 4633759312,
+      "etsy_physical_listing_id": 4633760168,
+      "published_at": "2026-12-06",
+      "links": {
+        "physical": "https://www.etsy.com/listing/4633760168",
+        "digital": "https://www.etsy.com/listing/4633759312"
+      }
     },
     {
       "slug": "twilight-pier",
@@ -470,7 +477,7 @@
       "collection": "Collection 01",
       "anime_internal": "Hunter x Hunter",
       "concept_internal": "Twilight Pier (Hunter x Hunter)",
-      "status": "pending-approval",
+      "status": "live",
       "palette_family": "Dusk",
       "concept": "A fishing rod resting on a quiet island pier at dusk, with a whale-shaped island on the horizon, an exam-style airship drifting overhead and a green rowboat numbered 405 moored below.",
       "files": {
@@ -544,7 +551,14 @@
           "description": "A fishing rod resting on a quiet pier at dusk, with a whale-shaped island on the horizon and a small green rowboat tied up below.\n\nDeep blues and soft violet light, clean lines and a lot of open space make this a still, easy-to-live-with print. Fans will notice the airship drifting overhead and the number on the boat. Everyone else just sees a peaceful evening by the water.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
         }
       },
-      "printify_product_id": "6b0df8a37d7e816e1103144d"
+      "printify_product_id": "6b0df8a37d7e816e1103144d",
+      "etsy_digital_listing_id": 4633759462,
+      "etsy_physical_listing_id": 4633760222,
+      "published_at": "2026-12-06",
+      "links": {
+        "physical": "https://www.etsy.com/listing/4633760222",
+        "digital": "https://www.etsy.com/listing/4633759462"
+      }
     },
     {
       "slug": "autumn-rooftops",
@@ -635,7 +649,7 @@
       "collection": "Collection 01",
       "anime_internal": "Dragon Ball Z",
       "concept_internal": "Island House (Dragon Ball Z)",
-      "status": "pending-approval",
+      "status": "live",
       "palette_family": "Desert noon",
       "concept": "A lone beach hut with two palms on a tiny round island in open noon sea, a small sea turtle resting on the sand, a row of seven plain amber pebbles at the waterline and a single drifting cloud (hermit's-island setting).",
       "files": {
@@ -709,6 +723,14 @@
           ],
           "description": "A little hut and two palms on a tiny island in open water, with a turtle resting on the sand and a row of amber pebbles by the waves.\n\nSoft sky blues, warm sand and one small orange door, with lots of open sea around it. It works as a calm noon seascape, and fans will notice the small details on the shore.\n\nPairs well with the other prints in Collection 01 if you want a matching set on one wall.\n\nWhat you get\n• 2 high-res files (300 DPI): 11x14 and 16x20\n• Instant download after purchase\n• Nothing physical will be shipped\n• For personal use only\n\nPrefer a ready-made print? The physical version is in my shop. [link to the physical listing]\n\nDesigned by me using AI tools as part of my process."
         }
+      },
+      "etsy_digital_listing_id": 4633753477,
+      "printify_product_id": "6b158fc8ee66136f5310047c",
+      "etsy_physical_listing_id": 4633760290,
+      "published_at": "2026-12-06",
+      "links": {
+        "physical": "https://www.etsy.com/listing/4633760290",
+        "digital": "https://www.etsy.com/listing/4633753477"
       }
     }
   ]
